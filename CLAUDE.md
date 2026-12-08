@@ -32,7 +32,7 @@ This is a static marketing website for "Bdgt" - a privacy-focused monthly budget
 ### Styling Approach
 - Most styles are embedded directly in the HTML `<style>` tags
 - Additional styles in `style.css` (mainly for screenshot components)
-- Uses Apple-inspired design language with system fonts
+- Uses Apple's system font (San Francisco) on Apple devices; other devices get self-hosted Inter from `fonts/` (SIL OFL), a close match. SF Pro itself can't be hosted on the web under Apple's licence
 - Responsive design with mobile-first approach
 
 ### Key Components
