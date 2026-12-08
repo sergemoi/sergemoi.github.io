@@ -37,190 +37,9 @@
     <link rel="icon" type="image/png" sizes="32x32" href="images/1024.png">
     <link rel="apple-touch-icon" href="images/1024.png">
     
-    <!-- Link to consolidated stylesheet -->
-    <link rel="stylesheet" href="style.css">
-    
-    <!-- Additional styles for better text formatting -->
-    <style>
-        .description-section {
-            max-width: 700px;
-            margin: 60px auto;
-            text-align: center;
-        }
-        
-        .description-section .description-content {
-            text-align: center;
-        }
-        
-        .description-section .feature-section {
-            text-align: center;
-        }
-        
-        .description-title {
-            font-size: 2.2rem;
-            font-weight: 600;
-            color: #1d1d1f;
-            margin-bottom: 30px;
-            letter-spacing: -0.02em;
-        }
-        
-        .description-content {
-            font-size: 1rem;
-            line-height: 1.6;
-            color: #1d1d1f;
-            margin-bottom: 30px;
-            max-width: 600px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-        
-        .description-content p {
-            margin-bottom: 20px;
-            font-size: 1rem;
-            color: #1d1d1f;
-            text-align: left;
-        }
-        
-        .feature-section {
-            margin: 25px 0;
-            max-width: 600px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-        
-        .feature-section h3 {
-            font-size: 1.3rem;
-            font-weight: 600;
-            color: #1d1d1f;
-            margin-bottom: 15px;
-        }
-        
-        .feature-list {
-            list-style: none;
-            padding: 0;
-            margin: 0 0 20px 0;
-            text-align: left;
-            display: inline-block;
-        }
-        
-        .feature-list li {
-            padding: 8px 0;
-            padding-left: 20px;
-            position: relative;
-            font-size: 0.95rem;
-            color: #1d1d1f;
-        }
-        
-        .feature-list li:before {
-            content: "•";
-            color: #007aff;
-            font-weight: bold;
-            position: absolute;
-            left: 0;
-        }
-        
-        .versions-section {
-            background: #f8f9fa;
-            border-radius: 16px;
-            padding: 30px;
-            margin: 30px 0;
-        }
-        
-        .versions-section h3 {
-            font-size: 1.3rem;
-            font-weight: 600;
-            color: #1d1d1f;
-            margin-bottom: 20px;
-            text-align: center;
-        }
-        
-        .version-comparison {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 30px;
-            margin-top: 20px;
-        }
-        
-        .version-card {
-            background: white;
-            border-radius: 12px;
-            padding: 25px;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-        }
-        
-        .version-card h4 {
-            font-size: 1.2rem;
-            font-weight: 600;
-            color: #1d1d1f;
-            margin-bottom: 10px;
-        }
-        
-        .version-card .version-subtitle {
-            font-size: 0.95rem;
-            color: #6e6e73;
-            margin-bottom: 15px;
-            text-align: center;
-        }
-        
-        .version-card .feature-list li {
-            font-size: 0.9rem;
-            padding: 6px 0;
-            padding-left: 18px;
-        }
-        
-        .version-card .feature-list li:before {
-            content: "•";
-            color: #007aff;
-            font-weight: bold;
-            position: absolute;
-            left: 0;
-        }
-        
-        @media (max-width: 768px) {
-            .description-title {
-                font-size: 1.8rem;
-            }
-            
-            .description-content {
-                font-size: 0.95rem;
-            }
-            
-            .version-comparison {
-                grid-template-columns: 1fr;
-                gap: 20px;
-            }
-            
-            .versions-section {
-                padding: 25px 20px;
-            }
-        }
-        
-        /* Centered bulleted list styling */
-        .centered-list {
-            list-style: none;
-            padding: 0;
-            margin: 20px 0;
-            text-align: left;
-            display: inline-block;
-        }
+    <meta name="color-scheme" content="light dark">
+    <link rel="stylesheet" href="home.css">
 
-        .centered-list li {
-            padding: 8px 0;
-            padding-left: 20px;
-            position: relative;
-            font-size: 1.125rem;
-            color: #1d1d1f;
-        }
-
-        .centered-list li:before {
-            content: "•";
-            color: #007aff;
-            font-weight: bold;
-            position: absolute;
-            left: 0;
-        }
-    </style>
-    
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
     {
@@ -240,8 +59,8 @@
         "name": "Bdgt"
       },
       "url": "https://thebdgt.app",
-      "downloadUrl": "https://apps.apple.com/app/bdgt",
-      "screenshot": "https://thebdgt.app/images/ss1.png",
+      "downloadUrl": "https://apps.apple.com/us/app/bdgt-monthly-budget-tracker/id6749635860",
+      "screenshot": "https://thebdgt.app/images/ss_1.png",
       "featureList": [
         "Monthly budget tracking",
         "Privacy-first design",
@@ -250,103 +69,187 @@
         "Category management",
         "No cloud sync required"
       ],
-      "softwareVersion": "1.0",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "ratingCount": "1"
-      }
+      "softwareVersion": "1.0"
     }
     </script>
 </head>
 <body>
-    <div class="index-container">
-        <header>
-            <div class="index-logo">
-                <img src="images/1024.png" alt="Bdgt - Monthly Budget Tracker App Logo">
+<header class="bar" id="bar"><div class="wrap">
+  <a class="brand" href="#top"><img src="images/1024.png" alt="">Bdgt.</a>
+  <nav class="nav"><a class="l" href="#tour">Tour</a><a class="l" href="#pricing">Pricing</a><a class="pill" href="https://apps.apple.com/us/app/bdgt-monthly-budget-tracker/id6749635860">Get</a></nav>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <div class="head">
+    <h1>Budget tracking, made simple.</h1>
+    <p class="sub">Minimum setup. No currency. Just numbers.</p>
+    <div class="cta">
+      <a class="store" href="https://apps.apple.com/us/app/bdgt-monthly-budget-tracker/id6749635860">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3-1.5z"/></svg>
+        <span><small>Download on the</small><b>App Store</b></span>
+      </a>
+      <p class="meta">No account. No cloud. Just your iPhone.</p>
+    </div>
+  </div>
+  <div class="heroPic">
+    <div class="phone" id="heroPhone" role="img" aria-label="Bdgt month view with balance, income, expenses and categories">
+      <div class="dev"><div class="scr">
+        <div class="island"></div><div class="sb"><span>9:41</span><svg viewBox="0 0 68 16"><rect x="0" y="9" width="3" height="5" rx="1"/><rect x="5" y="6" width="3" height="8" rx="1"/><rect x="10" y="3" width="3" height="11" rx="1"/><rect x="15" y="0" width="3" height="14" rx="1"/><path d="M33 13.5l-2.2-2.6a3.4 3.4 0 0 1 4.4 0zM28.6 8.3a6.8 6.8 0 0 1 8.8 0l-1.3 1.6a4.8 4.8 0 0 0-6.2 0zM26.4 5.7a10.2 10.2 0 0 1 13.2 0l-1.3 1.5a8.2 8.2 0 0 0-10.6 0z"/><rect x="45" y="1.5" width="20" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="47" y="3.5" width="14" height="7" rx="1.5"/><rect x="66" y="5" width="1.6" height="4" rx=".8"/></svg></div>
+        <div class="nb"><span class="dots3">•••</span><span class="mname"></span><svg class="act" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="9" rx="2"/><path d="M3 17h18M3 21h18"/></svg></div>
+        <div class="ct">
+          <div class="bc">
+            <p class="l">Balance</p>
+            <p class="n" id="hBal">0.00</p>
+            <div class="r"><span>Income<span class="chev"></span></span><span class="pos" id="hInc"></span></div>
+            <div class="r"><span>Estimated Expenses</span><span>-3520.00</span></div>
+            <div class="r"><span>Actual Expenses</span><span class="neg">-3016.32</span></div>
+          </div>
+          <div class="rest" style="display:grid;gap:2.6cqw">
+            <div class="cr"><div class="h"><div><b>🍕 Food</b><small>Budget: 400.00</small></div><div class="rt"><div><b>183.57</b><small>46% used</small></div><span class="chev up"></span></div></div>
+              <div class="tx"><div>Super Valu<small class="d1"></small></div><b>72.45</b></div>
+              <div class="tx"><div>Lidl<small class="d2"></small></div><b>65.89</b></div>
+              <div class="tx"><div>Tesco<small class="d3"></small></div><b>45.23</b></div>
             </div>
+            <div class="cr"><div class="h"><div><b>🏠 Home</b><small>Budget: 3000.00</small></div><div class="rt"><div><b>2715.00</b><small>90% used</small></div><span class="chev"></span></div></div></div>
+            <div class="cr"><div class="h"><div><b>🚗 Transport</b><small>Budget: 120.00</small></div><div class="rt"><div><b>117.75</b><small>98% used</small></div><span class="chev"></span></div></div></div>
+          </div>
+        </div>
+      </div></div>
+    </div>
+    <p class="slogan" id="slogan">Know your balance. Nothing more.</p>
+  </div>
+</div>
 
-            <h1 class="index-h1">Budget tracking made simple</h1>
-            <p class="index-subtitle">Minimum setup. No currency. Just numbers.</p>
-        </header>
+<section><div class="wrap">
+  <div class="head">
+    <h2>A budget app that doesn't get in your way.</h2>
+    <p class="lead">No charts to analyze, no currencies to configure, no accounts to create.</p>
+  </div>
+  <div class="narrow">
+    <p class="cap">What Bdgt asks of you</p>
+    <div class="card list">
+      <div class="row"><div><b>Currency</b><small>Type plain numbers. Works with any money.</small></div><span class="v">None</span></div>
+      <div class="row"><div><b>Account</b><small>Open the app and start your month.</small></div><span class="v">None</span></div>
+      <div class="row"><div><b>Cloud sync</b><small>Everything stays on your iPhone.</small></div><span class="v">Off</span></div>
+    </div>
+  </div>
+</div></section>
 
-        <main>
-            <section class="screenshot-container" aria-label="App Screenshots">
-                <div class="index-screenshot">
-                    <img src="images/ss_1.png" alt="Bdgt app interface showing monthly budget overview with categories like Food, Transport, and Home expenses" loading="lazy">
-                </div>
-            </section>
+<section id="tour"><div class="wrap">
+  <h2 class="head">See it in action.</h2>
+  <div class="car" id="car" tabindex="0" aria-label="App scenes">
 
-            <section class="description-section">
-                <h2 class="description-title">A budget app that doesn't get in your way.</h2>
-                
-                <div class="description-content">
-                    <p>Bdgt strips away the complexity that makes other apps overwhelming. No charts to analyze, no currencies to configure, no accounts to create. Just simple transaction tracking that helps you stay aware of your monthly spending.</p>
-                    
-                    <div class="feature-section">
-                        <h3>Designed for doing, not analyzing:</h3>
-                        <ul class="feature-list">
-                            <li>Add transactions in seconds with smart suggestions</li>
-                            <li>Effortless swipe gestures for daily operations</li>
-                            <li>Clean interface focused on your current month</li>
-                            <li>Multiple income sources for freelancers and contractors</li>
-                            <li>Export your data anytime - CSV or PDF formats</li>
-                            <li>Instant balance updates as you track expenses</li>
-                        </ul>
-                    </div>
-
-                    <div class="feature-section">
-                        <h3>Built for simplicity:</h3>
-                        <ul class="feature-list">
-                            <li>Minimum setup required - start budgeting immediately</li>
-                            <li>Work with any currency using plain numbers</li>
-                            <li>Distraction-free design without overwhelming charts</li>
-                            <li>Intuitive category management up to 15 per month</li>
-                            <li>Local data storage - your privacy, your control</li>
-                        </ul>
-                    </div>
-
-                    <div class="versions-section">
-                        <h3>Two versions to fit your needs:</h3>
-                        <div class="version-comparison">
-                            <div class="version-card">
-                                <h4>Free Version</h4>
-                                <p class="version-subtitle">Perfect for basic budgeting</p>
-                                <ul class="feature-list">
-                                    <li>3 months per year</li>
-                                    <li>3 categories per month</li>
-                                    <li>10 transactions per category</li>
-                                    <li>8 income sources per month</li>
-                                    <li>3 recurring transactions</li>
-                                </ul>
-                            </div>
-                            <div class="version-card">
-                                <h4>Pro Version</h4>
-                                <p class="version-subtitle">For expanded tracking</p>
-                                <ul class="feature-list">
-                                    <li>Unlimited months per year</li>
-                                    <li>15 categories per month</li>
-                                    <li>100 transactions per category</li>
-                                    <li>8 income sources per month</li>
-                                    <li>10 recurring transactions</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-
-                    <p>Bdgt is for people who want to track spending without the complexity. No overwhelming features, no distractions. Just simple budgeting that works.</p>
-                </div>
-            </section>
-
-            <section class="download-section">
-                <a href="https://apps.apple.com/us/app/bdgt-monthly-budget-tracker/id6749635860" class="app-store-button" aria-label="Download Bdgt on the App Store">
-                    <img src="images/app_store_download.svg" alt="Download on the App Store" width="119" height="40">
-                </a>
-            </section>
-        </main>
+    <div class="slide">
+      <div class="phone scene" role="img" aria-label="Swiping a category row to reveal edit and delete">
+        <div class="dev"><div class="scr clip">
+          <div class="island"></div><div class="sb"><span>9:41</span></div>
+          <div class="nb"><span class="dots3">•••</span><span class="mname"></span><span></span></div>
+          <div class="ct">
+            <div class="bc"><p class="l">Balance</p><p class="n">1983.68</p><div class="r"><span>Actual Expenses</span><span class="neg">-3016.32</span></div></div>
+            <div class="sw f"><div class="ac l"><i style="background:var(--pos)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></i></div>
+              <div class="cr"><div class="h"><div><b>🍕 Food</b><small>Budget: 400.00</small></div><div class="rt"><div><b>183.57</b><small>46% used</small></div></div></div></div></div>
+            <div class="sw h"><div class="ac r"><i style="background:var(--neg)"><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg></i><i style="background:var(--blue)"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></i></div>
+              <div class="cr"><div class="h"><div><b>🏠 Home</b><small>Budget: 3000.00</small></div><div class="rt"><div><b>2715.00</b><small>90% used</small></div></div></div></div></div>
+            <div class="cr"><div class="h"><div><b>🚗 Transport</b><small>Budget: 120.00</small></div><div class="rt"><div><b>117.75</b><small>98% used</small></div></div></div></div>
+          </div>
+        </div></div>
+      </div>
+      <h3>Swipe to act</h3><p>Add, edit or delete with a swipe.</p>
     </div>
 
-<script src="footer.js"></script>
-    
+    <div class="slide">
+      <div class="phone scene" id="addScene" role="img" aria-label="Adding an expense with a suggested store">
+        <div class="dev"><div class="scr clip sheetbg">
+          <div class="island"></div><div class="sb" style="color:#fff"><span>9:41</span></div>
+          <div class="behind"></div>
+          <div class="sheet">
+            <div class="nb"><span style="color:var(--blue);font-weight:400;font-size:4.6cqw">Done</span><span style="font-size:4.8cqw">Add Expense</span><span class="act addb" id="addBtn">Add</span></div>
+            <div class="grp"><div class="fr"><span>Category</span><span class="g">🍕 Food ⇅</span></div></div>
+            <p class="gcap">EXPENSE DETAILS</p>
+            <div class="grp">
+              <div class="fr"><span id="fStore"><span class="ph">Description</span></span></div>
+              <div class="fr"><span id="fAmt"><span class="ph">Amount</span></span></div>
+              <div class="fr"><span>Date</span><span class="datep" id="fDate"></span></div>
+            </div>
+            <div class="grp sugg" id="sugg"><p class="gcap" style="padding-top:3cqw">Frequent descriptions:</p>
+              <div class="chips"><span class="chip">Super Valu</span><span class="chip">Lidl</span><span class="chip">Tesco</span></div></div>
+          </div>
+        </div></div>
+      </div>
+      <h3>Add in seconds</h3><p>Tap a frequent store, type the amount.</p>
+    </div>
+
+    <div class="slide">
+      <div class="phone scene" role="img" aria-label="Reordering categories by dragging">
+        <div class="dev"><div class="scr clip sheetbg">
+          <div class="island"></div><div class="sb" style="color:#fff"><span>9:41</span></div>
+          <div class="behind"></div>
+          <div class="sheet">
+            <div class="nb"><span></span><span style="font-size:4.8cqw">Edit Categories</span><span class="act">Done</span></div>
+            <div class="capr"><span>CATEGORIES</span><span>3/15</span></div>
+            <div class="rl">
+              <div class="rr d"><div class="cr" style="padding:0;background:none"><b>🍕 Food</b><small>Budget: 400.00</small></div><div class="cr" style="padding:0;background:none;text-align:right"><b>183.57</b><small>46%</small></div></div>
+              <div class="rr d"><div class="cr" style="padding:0;background:none"><b>🏠 Home</b><small>Budget: 3000.00</small></div><div class="cr" style="padding:0;background:none;text-align:right"><b>2715.00</b><small>90%</small></div></div>
+              <div class="rr t"><div class="cr" style="padding:0;background:none"><b>🚗 Transport</b><small>Budget: 120.00</small></div><div class="cr" style="padding:0;background:none;text-align:right"><b>117.75</b><small>98%</small></div></div>
+            </div>
+            <span class="fab">+ Add Category</span>
+          </div>
+        </div></div>
+      </div>
+      <h3>Your order, your categories</h3><p>Drag to reorder. Up to 15 a month.</p>
+    </div>
+
+  </div>
+  <div class="dots" id="dots"></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="head">Built for doing, not analyzing.</h2>
+  <div class="featGrid">
+    <div class="card list">
+      <div class="row"><div><b>Smart suggestions</b><small>Your usual stores, one tap away.</small></div></div>
+      <div class="row"><div><b>Swipe gestures</b><small>Edit or delete without opening a menu.</small></div></div>
+      <div class="row"><div><b>One month at a time</b><small>A clean view of the month you're in.</small></div></div>
+    </div>
+    <div class="card list">
+      <div class="row"><div><b>Multiple incomes</b><small>Made for freelancers and contractors.</small></div></div>
+      <div class="row"><div><b>CSV and PDF export</b><small>Take your data anywhere, anytime.</small></div></div>
+      <div class="row"><div><b>Instant balance</b><small>Updates the moment you add an expense.</small></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+  <h2 class="head">Sized for your budget.</h2>
+  <p class="lead head">Bdgt fits a small household as it is. Pro is for bigger budgets: a one-time $2.99 purchase, no subscription.</p>
+  <div class="card plans" id="plans" data-plan="pro">
+    <div class="toggle" role="tablist"><button data-p="free">Free</button><button data-p="pro" class="on">Pro · $2.99</button></div>
+    <table>
+      <thead><tr><th></th><th class="free">Free<span>Small households</span></th><th class="pro">Pro<span>$2.99, one time</span></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p class="foot">8 income sources per month on both.</p>
+  </div>
+</div></section>
+
+<section class="final"><div class="wrap">
+  <h2>Start your first month.</h2>
+  <div class="cta">
+    <a class="store" href="https://apps.apple.com/us/app/bdgt-monthly-budget-tracker/id6749635860">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3-1.5z"/></svg>
+      <span><small>Download on the</small><b>App Store</b></span>
+    </a>
+    <p class="meta">For iPhone.</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <nav><a href="whatsnew.html">What's New</a><a href="support.html">Support</a><a href="privacy-policy.html">Privacy Policy</a></nav>
+  <span>© 2026 Bdgt.</span>
+</div></footer>
+
+<script src="home.js"></script>
 </body>
 </html>
