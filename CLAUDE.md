@@ -11,8 +11,9 @@ This is a static marketing website for "Bdgt" - a privacy-focused monthly budget
 - **Static HTML/CSS Website**: Simple, lightweight static site with no build process required
 - **File Structure**:
   - `index.html` - Main landing page with app showcase
+  - `home.css` / `home.js` - Landing page styles and behaviour (used only by `index.html`)
   - `privacy-policy.html` - Privacy policy page (required for App Store)
-  - `style.css` - Additional styles (some styles are embedded in HTML)
+  - `style.css` - Shared styles for the other pages (privacy, support, what's new)
   - `images/` - App assets including logo, screenshots, and App Store badge
   - `test page/` - Development/testing versions of the pages
 
@@ -35,9 +36,11 @@ This is a static marketing website for "Bdgt" - a privacy-focused monthly budget
 - Responsive design with mobile-first approach
 
 ### Key Components
-- **Hero Section**: App name, tagline, and main screenshot
-- **Features Grid**: 6-feature grid highlighting app benefits
+- **Hero Section**: Tagline, App Store button and a live HTML rendering of the app's month view. The balance card pops out and counts up to a random balance (500-10,000) when scrolled into the upper half of the screen.
+- **App UI scenes**: The app's screens are rendered in HTML/CSS (not screenshots), sized in `cqw` units inside `.phone`. Swipe, add-expense and reorder scenes animate only while visible. Update them by hand when the app's design changes.
+- **Features and pricing**: Grouped lists in the app's iOS style; Standard vs Pro comparison table
 - **Download Section**: Call-to-action with App Store link
+- **Copy rule**: Avoid "free to start" style phrasing; describe Standard as fitting small households and Pro as a one-time purchase for bigger budgets
 - **Privacy-First Messaging**: Emphasizes local data storage and no cloud sync
 
 ## Content Guidelines
