@@ -2,12 +2,19 @@
    IDEA the page is built from the app itself: its screens are rendered live in HTML, not pasted as screenshots
    PICTURE a live month view in the hero whose balance card pops out and counts up; animated swipe, add and reorder scenes below
    COLOUR iOS grouped bg #F2F2F7, white cards, systemBlue for actions, systemGreen/Red only on money
-   TYPE SF Pro via system stack, same as the app
+   TYPE SF Pro via system stack, same as the app; self-hosted Inter elsewhere
    LAYOUT single centred column at every width; only text inside cards is left-aligned */
+/* Inter (SIL OFL, fonts/OFL.txt): stands in for Apple's San Francisco on devices that don't have it.
+   Only Apple devices (html.apple, set in the page head) use the system font; Chromium maps -apple-system and
+   BlinkMacSystemFont to Segoe UI / Roboto elsewhere, so those names must not be in the default stack. */
+@font-face{font-family:"Inter Web";font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/inter-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Inter Web";font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/inter-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+html{--font:"Inter Web","Helvetica Neue",Arial,sans-serif}
+html.apple{--font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",sans-serif}
 :root{color-scheme:light dark;--bg:light-dark(#f2f2f7,#000000);--card:light-dark(#ffffff,#1c1c1e);--ink:light-dark(#000000,#ffffff);--ink2:light-dark(#8a8a8e,#8d8d93);--line:light-dark(#e3e3e8,#38383a);--blue:light-dark(#007aff,#0a84ff);--blueSoft:light-dark(#e5f0ff,#0a2a4d);--pos:light-dark(#34c759,#30d158);--neg:light-dark(#ff3b30,#ff453a);--badge:light-dark(#000,#fff);--badgeInk:light-dark(#fff,#000);--bezel:light-dark(#111,#3a3a3c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0;margin:0}
-body{background:var(--bg);color:var(--ink);font:17px/1.47 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--ink);font:17px/1.47 var(--font);overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 .num{font-variant-numeric:tabular-nums}
 .wrap{max-width:1040px;margin:0 auto;padding-left:max(5vw,20px,env(safe-area-inset-left,0px));padding-right:max(5vw,20px,env(safe-area-inset-right,0px))}
