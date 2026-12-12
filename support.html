@@ -2,40 +2,50 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script>/* Apple devices use their own San Francisco font; everyone else gets the bundled Inter (see home.css / style.css) */try{if(/Mac|iPhone|iPad|iPod/.test(navigator.platform||navigator.userAgent))document.documentElement.classList.add('apple')}catch(e){}</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <script>try{if(/Mac|iPhone|iPad|iPod/.test(navigator.platform||navigator.userAgent))document.documentElement.classList.add('apple')}catch(e){}</script>
     <title>Bdgt - Support</title>
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Favicon -->
+    <meta name="description" content="Support for Bdgt, the monthly budget tracker for iOS. Export help, privacy and currency questions.">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f2f7">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
     <link rel="icon" type="image/png" sizes="32x32" href="images/1024.png">
     <link rel="apple-touch-icon" href="images/1024.png">
-
+    <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <meta name="color-scheme" content="light dark">
+    <link rel="stylesheet" href="site.css">
 </head>
 <body>
-    <div class="page-container">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar" id="bar"><div class="wrap">
+  <a class="brand" href="index.html"><img src="images/1024.png" width="30" height="30" alt="">Bdgt.</a>
+  <nav class="nav" aria-label="Main">
+    <a class="l" href="index.html#tour">Tour</a><a class="l" href="index.html#pricing">Pricing</a><a class="l" href="index.html#faq">FAQ</a><a class="pill" href="https://apps.apple.com/us/app/bdgt-monthly-budget-tracker/id6749635860">Get</a>
+  </nav>
+</div></header>
 
-        <div class="content">
-            <div class="section">
-                <h2>Contact Us</h2>
-                <p><a href="mailto:sergeimoistus@me.com">Email us</a> if you have questions, feedback, or need assistance with Bdgt.</p>
-            </div>
+<main id="main" class="wrap page">
+  <div class="head">
+    <h1>Support</h1>
+    <p class="lead">Questions, feedback, or need a hand with Bdgt? Email us and we'll get back to you.</p>
+    <a class="contactBtn" href="mailto:sergeimoistus@me.com">Email us</a>
+  </div>
 
-            <div class="section">
-                <h2>Common Questions</h2>
-                <p><strong>How do I export my budget data?</strong><br>
-                You can export your data as CSV or PDF files directly from the app's settings.</p><br>
-                
-                <p><strong>Is my data backed up to the cloud?</strong><br>
-                No, all your data stays locally on your device for complete privacy.</p><br>
-                
-                <p><strong>Can I use Bdgt with different currencies?</strong><br>
-                Yes! Bdgt works with plain numbers, so you can use any currency.</p><br>
-            </div>
-        </div>
+  <section aria-labelledby="faq-h">
+    <h2 id="faq-h">Common questions</h2>
+    <div class="faq" style="margin:0">
+      <details class="card"><summary>How do I export my budget data?</summary><p>You can export your data as CSV or PDF files directly from the app's settings - locally, only when you ask.</p></details>
+      <details class="card"><summary>Is my data backed up to the cloud?</summary><p>No. All your data stays locally on your device for complete privacy.</p></details>
+      <details class="card"><summary>Can I use Bdgt with different currencies?</summary><p>Yes. Bdgt works with plain numbers, so you can use any currency - or none at all.</p></details>
+      <details class="card"><summary>Do I need an account?</summary><p>No. Open the app and start your month.</p></details>
     </div>
+  </section>
+</main>
 
-<script src="footer.js"></script>
-
+<footer><div class="wrap">
+  <a class="brand" href="index.html"><img src="images/1024.png" width="30" height="30" alt="">Bdgt.</a>
+  <nav aria-label="Footer"><a href="whatsnew.html">What's New</a><a href="support.html" aria-current="page">Support</a><a href="privacy-policy.html">Privacy Policy</a></nav>
+  <span>© 2026 Bdgt.</span>
+</div></footer>
+<script src="site.js"></script>
 </body>
 </html>

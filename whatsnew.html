@@ -2,34 +2,46 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script>/* Apple devices use their own San Francisco font; everyone else gets the bundled Inter (see home.css / style.css) */try{if(/Mac|iPhone|iPad|iPod/.test(navigator.platform||navigator.userAgent))document.documentElement.classList.add('apple')}catch(e){}</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <script>try{if(/Mac|iPhone|iPad|iPod/.test(navigator.platform||navigator.userAgent))document.documentElement.classList.add('apple')}catch(e){}</script>
     <title>Bdgt - What's New</title>
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Favicon -->
+    <meta name="description" content="Latest updates and releases for Bdgt, the monthly budget tracker for iOS.">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f2f7">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
     <link rel="icon" type="image/png" sizes="32x32" href="images/1024.png">
     <link rel="apple-touch-icon" href="images/1024.png">
-
+    <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <meta name="color-scheme" content="light dark">
+    <link rel="stylesheet" href="site.css">
 </head>
 <body>
-    <div class="page-container">
-        <div class="page-header">
-            <h1>What's New</h1>
-            <p class="subtitle">Latest updates and releases</p>
-        </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar" id="bar"><div class="wrap">
+  <a class="brand" href="index.html"><img src="images/1024.png" width="30" height="30" alt="">Bdgt.</a>
+  <nav class="nav" aria-label="Main">
+    <a class="l" href="index.html#tour">Tour</a><a class="l" href="index.html#pricing">Pricing</a><a class="l" href="index.html#faq">FAQ</a><a class="pill" href="https://apps.apple.com/us/app/bdgt-monthly-budget-tracker/id6749635860">Get</a>
+  </nav>
+</div></header>
 
-        <div id="releases-container">
-            <div class="content">
-                <div class="section">
-                    <p style="color: #6e6e73;">Loading releases...</p>
-                </div>
-            </div>
-        </div>
+<main id="main" class="wrap page">
+  <div class="head">
+    <h1>What's New</h1>
+    <p class="lead">Latest updates and releases.</p>
+  </div>
+  <section>
+    <div id="releases-container">
+      <div class="card release"><p>Loading releases…</p></div>
     </div>
+    <noscript><div class="card release"><p>Release notes need JavaScript enabled. The latest version is available on the App Store.</p></div></noscript>
+  </section>
+</main>
 
+<footer><div class="wrap">
+  <a class="brand" href="index.html"><img src="images/1024.png" width="30" height="30" alt="">Bdgt.</a>
+  <nav aria-label="Footer"><a href="whatsnew.html" aria-current="page">What's New</a><a href="support.html">Support</a><a href="privacy-policy.html">Privacy Policy</a></nav>
+  <span>© 2026 Bdgt.</span>
+</div></footer>
+<script src="site.js"></script>
 <script src="releases.js"></script>
-<script src="footer.js"></script>
-
 </body>
 </html>
