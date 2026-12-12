@@ -1,80 +1,34 @@
-// releases.js - Dynamic changelog management
-(function() {
-    // Generate HTML for a single release
-    function generateReleaseHTML(release) {
-        let contentHTML = '';
+// releases.js - render releases.json (What's New page) as cards on the shared design system.
+(function () {
+  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
-        if (release.description) {
-            // Single description paragraph
-            contentHTML = `<p>${release.description}</p>`;
-        } else if (release.changes && Array.isArray(release.changes)) {
-            // Multiple changes as bullet list
-            contentHTML = `
-                <ul class="centered-list">
-                    ${release.changes.map(change => `<li>${change}</li>`).join('\n                    ')}
-                </ul>
-            `;
-        }
+  function changeHTML(r) {
+    if (r.changes && Array.isArray(r.changes) && r.changes.length)
+      return '<ul>' + r.changes.map(c => '<li>' + esc(c) + '</li>').join('') + '</ul>';
+    if (r.description)
+      return r.description.split(/\n+/).filter(Boolean).map(p => '<p>' + esc(p) + '</p>').join('');
+    return '';
+  }
 
-        return `
-            <div class="content">
-                <div class="section">
-                    <h2>Version ${release.version}</h2>
-                    ${contentHTML}
-                </div>
-            </div>
-        `;
-    }
+  function render(data) {
+    const box = document.getElementById('releases-container');
+    if (!data || !Array.isArray(data.releases)) return showError();
+    box.innerHTML = data.releases.map(r =>
+      '<article class="card release"><h2>Version <span class="ver">' + esc(r.version) + '</span></h2>' + changeHTML(r) + '</article>'
+    ).join('');
+  }
 
-    // Render all releases
-    function renderReleases(data) {
-        const container = document.getElementById('releases-container');
+  function showError() {
+    const box = document.getElementById('releases-container');
+    if (box) box.innerHTML = '<div class="card release"><p>Failed to load releases. Please check your connection and try refreshing the page.</p></div>';
+  }
 
-        if (!data || !data.releases || !Array.isArray(data.releases)) {
-            showError('Invalid data format');
-            return;
-        }
+  function load() {
+    fetch('releases.json')
+      .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(render)
+      .catch(e => { console.error('Releases:', e); showError(); });
+  }
 
-        const releasesHTML = data.releases
-            .map(release => generateReleaseHTML(release))
-            .join('\n        ');
-
-        container.innerHTML = releasesHTML;
-    }
-
-    // Show error message
-    function showError(message) {
-        const container = document.getElementById('releases-container');
-        container.innerHTML = `
-            <div class="content">
-                <div class="section">
-                    <p style="color: #ff3b30;">Failed to load releases. ${message}</p>
-                    <p style="color: #6e6e73; font-size: 1rem; margin-top: 10px;">Please try refreshing the page.</p>
-                </div>
-            </div>
-        `;
-    }
-
-    // Load releases from JSON
-    function loadReleases() {
-        fetch('releases.json')
-            .then(response => {
-                if (!response.ok) {
-                    throw new Error(`HTTP error! status: ${response.status}`);
-                }
-                return response.json();
-            })
-            .then(data => renderReleases(data))
-            .catch(error => {
-                console.error('Error loading releases:', error);
-                showError('Please check your connection.');
-            });
-    }
-
-    // Initialize when DOM is ready
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', loadReleases);
-    } else {
-        loadReleases();
-    }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', load); else load();
 })();

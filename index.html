@@ -2,17 +2,19 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script>/* Apple devices use their own San Francisco font; everyone else gets the bundled Inter (see home.css / style.css) */try{if(/Mac|iPhone|iPad|iPod/.test(navigator.platform||navigator.userAgent))document.documentElement.classList.add('apple')}catch(e){}</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <script>/* Apple devices use their own San Francisco font; everyone else gets the bundled Inter (see site.css) */try{if(/Mac|iPhone|iPad|iPod/.test(navigator.platform||navigator.userAgent))document.documentElement.classList.add('apple')}catch(e){}</script>
     <title>Bdgt - Monthly Budget Tracker for iOS</title>
-    
+
     <!-- SEO Meta Tags -->
     <meta name="description" content="Bdgt is a small, monthly budget tracker for iOS focused on simplicity. Track expenses with minimum setup, no currency, just numbers. All data stays on your device.">
     <meta name="keywords" content="budget tracker, iOS app, monthly budget, expense tracker, easy, simple budgeting, personal finance, budget app">
     <meta name="author" content="Bdgt">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://thebdgt.app">
-    
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f2f7">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
+
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://thebdgt.app">
@@ -20,26 +22,27 @@
     <meta property="og:description" content="Bdgt is a small, monthly budget tracker for iOS focused on simplicity. Minimum setup, no currency, just numbers. All your data stays on your device.">
     <meta property="og:image" content="https://thebdgt.app/images/1024.png">
     <meta property="og:site_name" content="Bdgt">
-    
+
     <!-- Twitter Card -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://thebdgt.app">
     <meta property="twitter:title" content="Bdgt - Monthly Budget Tracker for iOS">
     <meta property="twitter:description" content="Bdgt is a small, monthly budget tracker for iOS focused on simplicity. Minimum setup, no currency, just numbers. All your data stays on your device.">
     <meta property="twitter:image" content="https://thebdgt.app/images/1024.png">
-    
+
     <!-- App Store Meta -->
     <meta name="apple-itunes-app" content="app-id=6749635860">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
-    
+
     <!-- Favicon -->
     <link rel="icon" type="image/png" sizes="32x32" href="images/1024.png">
     <link rel="apple-touch-icon" href="images/1024.png">
-    
+    <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
     <meta name="color-scheme" content="light dark">
-    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="site.css">
 
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
@@ -70,27 +73,29 @@
         "Category management",
         "No cloud sync required"
       ],
-      "softwareVersion": "1.0"
+      "softwareVersion": "1.1.3"
     }
     </script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="bar" id="bar"><div class="wrap">
-  <a class="brand" href="#top"><img src="images/1024.png" alt="">Bdgt.</a>
-  <nav class="nav"><a class="l" href="#tour">Tour</a><a class="l" href="#pricing">Pricing</a><a class="pill" href="https://apps.apple.com/us/app/bdgt-monthly-budget-tracker/id6749635860">Get</a></nav>
+  <a class="brand" href="index.html"><img src="images/1024.png" width="30" height="30" alt="">Bdgt.</a>
+  <nav class="nav" aria-label="Main">
+    <a class="l" href="#tour">Tour</a><a class="l" href="#pricing">Pricing</a><a class="l" href="#faq">FAQ</a><a class="pill" href="https://apps.apple.com/us/app/bdgt-monthly-budget-tracker/id6749635860">Get</a>
+  </nav>
 </div></header>
 
-<main id="top">
+<main id="main">
 <div class="wrap hero">
   <div class="head">
     <h1>Budget tracking, made simple.</h1>
     <p class="sub">Minimum setup. No currency. Just numbers.</p>
-    <div class="cta">
+    <div class="cta" id="heroCta">
       <a class="store" href="https://apps.apple.com/us/app/bdgt-monthly-budget-tracker/id6749635860">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3-1.5z"/></svg>
         <span><small>Download on the</small><b>App Store</b></span>
       </a>
-      <p class="meta">No account. No cloud. Just your iPhone.</p>
     </div>
   </div>
   <div class="heroPic">
@@ -101,8 +106,8 @@
         <div class="ct">
           <div class="bc">
             <p class="l">Balance</p>
-            <p class="n" id="hBal">0.00</p>
-            <div class="r"><span>Income<span class="chev"></span></span><span class="pos" id="hInc"></span></div>
+            <p class="n" id="hBal" data-value="1983.68">1983.68</p>
+            <div class="r"><span>Income<span class="chev"></span></span><span class="pos">+5000.00</span></div>
             <div class="r"><span>Estimated Expenses</span><span>-3520.00</span></div>
             <div class="r"><span>Actual Expenses</span><span class="neg">-3016.32</span></div>
           </div>
@@ -118,7 +123,6 @@
         </div>
       </div></div>
     </div>
-    <p class="slogan" id="slogan">Know your balance. Nothing more.</p>
   </div>
 </div>
 
@@ -127,22 +131,21 @@
     <h2>A budget app that doesn't get in your way.</h2>
     <p class="lead">No charts to analyze, no currencies to configure, no accounts to create.</p>
   </div>
-  <div class="narrow">
-    <p class="cap">What Bdgt asks of you</p>
-    <div class="card list">
-      <div class="row"><div><b>Currency</b><small>Type plain numbers. Works with any money.</small></div><span class="v">None</span></div>
-      <div class="row"><div><b>Account</b><small>Open the app and start your month.</small></div><span class="v">None</span></div>
-      <div class="row"><div><b>Cloud sync</b><small>Everything stays on your iPhone.</small></div><span class="v">Off</span></div>
-    </div>
+  <div class="asks" aria-label="What Bdgt asks of you">
+    <span class="ask"><b>Currency</b> · <span>None - plain numbers</span></span>
+    <span class="ask"><b>Account</b> · <span>None - just open it</span></span>
+    <span class="ask"><b>Cloud sync</b> · <span>Off - stays on your iPhone</span></span>
   </div>
 </div></section>
 
 <section id="tour"><div class="wrap">
-  <h2 class="head">See it in action.</h2>
-  <div class="car" id="car" tabindex="0" aria-label="App scenes">
+  <div class="head">
+    <h2>See it in action.</h2>
+  </div>
+  <div class="tourGrid">
 
-    <div class="slide">
-      <div class="phone scene" role="img" aria-label="Swiping a category row to reveal edit and delete">
+    <div class="sceneCard">
+      <div class="phone scene" id="swipeScene" role="img" aria-label="Swiping a category row to reveal edit and delete">
         <div class="dev"><div class="scr clip">
           <div class="island"></div><div class="sb"><span>9:41</span></div>
           <div class="nb"><span class="dots3">•••</span><span class="mname"></span><span></span></div>
@@ -156,10 +159,10 @@
           </div>
         </div></div>
       </div>
-      <h3>Swipe to act</h3><p>Add, edit or delete with a swipe.</p>
+      <h3>Swipe to act</h3><p>Add, edit or delete with a swipe - no menus to open.</p>
     </div>
 
-    <div class="slide">
+    <div class="sceneCard">
       <div class="phone scene" id="addScene" role="img" aria-label="Adding an expense with a suggested store">
         <div class="dev"><div class="scr clip sheetbg">
           <div class="island"></div><div class="sb" style="color:#fff"><span>9:41</span></div>
@@ -178,11 +181,11 @@
           </div>
         </div></div>
       </div>
-      <h3>Add in seconds</h3><p>Tap a frequent store, type the amount.</p>
+      <h3>Add in seconds</h3><p>Tap a frequent store, type the amount, done.</p>
     </div>
 
-    <div class="slide">
-      <div class="phone scene" role="img" aria-label="Reordering categories by dragging">
+    <div class="sceneCard">
+      <div class="phone scene" id="reorderScene" role="img" aria-label="Reordering categories by dragging">
         <div class="dev"><div class="scr clip sheetbg">
           <div class="island"></div><div class="sb" style="color:#fff"><span>9:41</span></div>
           <div class="behind"></div>
@@ -202,11 +205,12 @@
     </div>
 
   </div>
-  <div class="dots" id="dots"></div>
 </div></section>
 
 <section><div class="wrap">
-  <h2 class="head">Built for doing, not analyzing.</h2>
+  <div class="head">
+    <h2>Built for doing, not analyzing.</h2>
+  </div>
   <div class="featGrid">
     <div class="card list">
       <div class="row"><div><b>Smart suggestions</b><small>Your usual stores, one tap away.</small></div></div>
@@ -222,35 +226,79 @@
 </div></section>
 
 <section id="pricing"><div class="wrap">
-  <h2 class="head">Sized for your budget.</h2>
-  <p class="lead head">Bdgt fits a small household as it is. Pro is for bigger budgets: a one-time $2.99 purchase, no subscription.</p>
-  <div class="card plans" id="plans" data-plan="pro">
-    <div class="toggle" role="tablist"><button data-p="free">Free</button><button data-p="pro" class="on">Pro · $2.99</button></div>
-    <table>
-      <thead><tr><th></th><th class="free">Free<span>Small households</span></th><th class="pro">Pro<span>$2.99, one time</span></th></tr></thead>
-      <tbody id="rows"></tbody>
-    </table>
-    <p class="foot">8 income sources per month on both.<br>$2.99 is the US App Store price. Prices vary by country; the App Store shows yours before you buy.</p>
+  <div class="head">
+    <h2>Sized for your budget.</h2>
+    <p class="lead">Bdgt fits a small household as it is. Pro is for bigger budgets: a one-time $2.99 purchase, no subscription.</p>
+  </div>
+  <div class="planToggle" role="group" aria-label="Choose plan" hidden>
+    <button type="button" data-plan-btn="free" aria-pressed="false">Free</button>
+    <button type="button" data-plan-btn="pro" class="on" aria-pressed="true">Pro - $2.99</button>
+  </div>
+  <div class="planGrid" id="planGrid">
+    <div class="card plan free">
+      <h3>Free</h3>
+      <p class="price">Small households</p>
+      <ul>
+        <li><span>Months per year</span><b>3</b></li>
+        <li><span>Categories per month</span><b>3</b></li>
+        <li><span>Transactions per category</span><b>10</b></li>
+        <li><span>Recurring templates</span><b>3</b></li>
+        <li><span>Income sources per month</span><b>8</b></li>
+      </ul>
+    </div>
+    <div class="card plan pro">
+      <span class="rec">Recommended</span>
+      <h3>Pro</h3>
+      <p class="price">$2.99, one time · bigger budgets</p>
+      <ul>
+        <li><span>Months per year</span><b>Unlimited</b></li>
+        <li><span>Categories per month</span><b>15</b></li>
+        <li><span>Transactions per category</span><b>100</b></li>
+        <li><span>Recurring templates</span><b>10</b></li>
+        <li><span>Income sources per month</span><b>8</b></li>
+      </ul>
+    </div>
+  </div>
+  <p class="foot">$2.99 is the US App Store price. Prices vary by country; the App Store shows yours before you buy.</p>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="head">
+    <h2>Common questions.</h2>
+  </div>
+  <div class="faq">
+    <details class="card"><summary>How do I export my budget data?</summary><p>You can export your data as CSV or PDF files directly from the app's settings - locally, only when you ask.</p></details>
+    <details class="card"><summary>Is my data backed up to the cloud?</summary><p>No. All your data stays locally on your device for complete privacy.</p></details>
+    <details class="card"><summary>Can I use Bdgt with different currencies?</summary><p>Yes. Bdgt works with plain numbers, so you can use any currency - or none at all.</p></details>
+    <details class="card"><summary>Do I need an account?</summary><p>No. Open the app and start your month.</p></details>
   </div>
 </div></section>
 
-<section class="final"><div class="wrap">
-  <h2>Start your first month.</h2>
-  <div class="cta">
-    <a class="store" href="https://apps.apple.com/us/app/bdgt-monthly-budget-tracker/id6749635860">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3-1.5z"/></svg>
-      <span><small>Download on the</small><b>App Store</b></span>
-    </a>
-    <p class="meta">For iPhone.</p>
+<section class="final" id="finalCta"><div class="wrap">
+  <div class="finalCard">
+    <h2>Start your first month.</h2>
+    <div class="cta">
+      <a class="store" href="https://apps.apple.com/us/app/bdgt-monthly-budget-tracker/id6749635860">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3-1.5z"/></svg>
+        <span><small>Download on the</small><b>App Store</b></span>
+      </a>
+      <p class="meta">For iPhone. No account. No cloud.</p>
+    </div>
   </div>
 </div></section>
 </main>
 
 <footer><div class="wrap">
-  <nav><a href="whatsnew.html">What's New</a><a href="support.html">Support</a><a href="privacy-policy.html">Privacy Policy</a></nav>
+  <a class="brand" href="index.html"><img src="images/1024.png" width="30" height="30" alt="">Bdgt.</a>
+  <nav aria-label="Footer"><a href="whatsnew.html">What's New</a><a href="support.html">Support</a><a href="privacy-policy.html">Privacy Policy</a></nav>
   <span>© 2026 Bdgt.</span>
 </div></footer>
 
-<script src="home.js"></script>
+<div class="stickyCta" id="stickyCta">
+  <div class="txt"><b>Bdgt</b><span>Monthly budget tracker</span></div>
+  <a class="store" href="https://apps.apple.com/us/app/bdgt-monthly-budget-tracker/id6749635860"><span><small>Get it on</small><b>App Store</b></span></a>
+</div>
+
+<script src="site.js"></script>
 </body>
 </html>

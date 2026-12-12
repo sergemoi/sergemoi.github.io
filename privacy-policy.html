@@ -2,77 +2,55 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script>/* Apple devices use their own San Francisco font; everyone else gets the bundled Inter (see home.css / style.css) */try{if(/Mac|iPhone|iPad|iPod/.test(navigator.platform||navigator.userAgent))document.documentElement.classList.add('apple')}catch(e){}</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <script>try{if(/Mac|iPhone|iPad|iPod/.test(navigator.platform||navigator.userAgent))document.documentElement.classList.add('apple')}catch(e){}</script>
     <title>Bdgt - Privacy Policy</title>
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Favicon -->
+    <meta name="description" content="Bdgt privacy policy: no data collection, local storage only.">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f2f7">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
     <link rel="icon" type="image/png" sizes="32x32" href="images/1024.png">
     <link rel="apple-touch-icon" href="images/1024.png">
-
+    <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <meta name="color-scheme" content="light dark">
+    <link rel="stylesheet" href="site.css">
 </head>
 <body>
-    <div class="page-container">
-        <div class="page-header">
-            <h1>Privacy Policy</h1>
-        </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar" id="bar"><div class="wrap">
+  <a class="brand" href="index.html"><img src="images/1024.png" width="30" height="30" alt="">Bdgt.</a>
+  <nav class="nav" aria-label="Main">
+    <a class="l" href="index.html#tour">Tour</a><a class="l" href="index.html#pricing">Pricing</a><a class="l" href="index.html#faq">FAQ</a><a class="pill" href="https://apps.apple.com/us/app/bdgt-monthly-budget-tracker/id6749635860">Get</a>
+  </nav>
+</div></header>
 
-        <div class="content">
-            <div class="section">
+<main id="main" class="wrap page">
+  <div class="head">
+    <h1>Privacy Policy</h1>
+    <p class="lead">Bdgt does not collect, store, or transmit any of your personal financial data. Everything stays on your device.</p>
+  </div>
 
-            </div>
+  <section><h2>Data Collection</h2><p>Bdgt does not collect, store, or transmit any of your personal financial data to external servers. All your budget information, transactions, and financial data remain stored locally on your device.</p></section>
 
-            <div class="section">
-                <h2>Data Collection</h2>
-                <p>Bdgt does not collect, store, or transmit any of your personal financial data to external servers. All your budget information, transactions, and financial data remain stored locally on your device.</p>
-            </div>
+  <section><h2>Data Storage</h2><p>Your financial information is stored locally on your device. This includes budget categories and amounts, income and expense transactions, monthly budget data, and app preferences and settings.</p></section>
 
-            <div class="section">
-                <h2>Data Storage</h2>
-                <p>Your financial information is stored locally on your device. This includes:</p>
-                </br>
-                <ul class="centered-list">
-                    <li>Budget categories and amounts</li>
-                    <li>Income and expense transactions</li>
-                    <li>Monthly budget data</li>
-                    <li>App preferences and settings</li>
-                </ul>
-            </div>
+  <section><h2>Data Sharing</h2><p>We do not share, sell, or transmit your personal data to third parties. Your financial information never leaves your device unless you explicitly choose to export it.</p></section>
 
-            <div class="section">
-                <h2>Data Sharing</h2>
-                <p>We do not share, sell, or transmit your personal data to third parties. Your financial information never leaves your device unless you explicitly choose to export it.</p>
-            </div>
+  <section><h2>Export Feature</h2><p>Bdgt includes an optional export feature that allows you to save your budget data as CSV or PDF files. This export is performed locally on your device and only when you initiate it.</p></section>
 
-            <div class="section">
-                <h2>Export Feature</h2>
-                <p>Bdgt includes an optional export feature that allows you to save your budget data as CSV or PDF files. This export is performed locally on your device and only when you initiate it.</p>
-            </div>
+  <section><h2>Analytics</h2><p>We do not collect usage analytics, crash reports, or any behavioral data from the app.</p></section>
 
-            <div class="section">
-                <h2>Analytics</h2>
-                <p>We do not collect usage analytics, crash reports, or any behavioral data from the app.</p>
-            </div>
+  <section><h2>Third-Party Services</h2><p>Bdgt does not integrate with any third-party services that could access your data. The app functions entirely offline.</p></section>
 
-            <div class="section">
-                <h2>Third-Party Services</h2>
-                <p>Bdgt does not integrate with any third-party services that could access your data. The app functions entirely offline.</p>
-            </div>
+  <section><h2>Data Security</h2><p>Your data is protected by iOS security features including device encryption and secure app sandboxing. We recommend keeping your device updated with the latest iOS version for optimal security.</p></section>
 
-            <div class="section">
-                <h2>Data Security</h2>
-                <p>Your data is protected by iOS security features including device encryption and secure app sandboxing. We recommend keeping your device updated with the latest iOS version for optimal security.</p>
-            </div>
+  <section><h2>Changes to Privacy Policy</h2><p>We may update this privacy policy from time to time. Any changes will be posted on this page with an updated revision date.</p></section>
+</main>
 
-            <div class="section">
-                <h2>Changes to Privacy Policy</h2>
-                <p>We may update this privacy policy from time to time. Any changes will be posted on this page with an updated revision date.</p>
-            </div>
-        </div>
-    </div>
-
-    <script src="footer.js"></script>
-
+<footer><div class="wrap">
+  <a class="brand" href="index.html"><img src="images/1024.png" width="30" height="30" alt="">Bdgt.</a>
+  <nav aria-label="Footer"><a href="whatsnew.html">What's New</a><a href="support.html">Support</a><a href="privacy-policy.html" aria-current="page">Privacy Policy</a></nav>
+  <span>© 2026 Bdgt.</span>
+</div></footer>
+<script src="site.js"></script>
 </body>
 </html>
