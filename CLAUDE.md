@@ -36,7 +36,7 @@ This is a static marketing website for "Bdgt" - a privacy-focused monthly budget
 - Dark mode via `light-dark()` tokens on every page; `:focus-visible` rings and `prefers-reduced-motion` support are part of the base stylesheet
 
 ### Key Components
-- **Hero Section**: Tagline, App Store button and a live HTML rendering of the app's month view. The balance is static HTML (no-JS safe) and counts up once, on first view.
+- **Hero Section**: Tagline, App Store button and a live HTML rendering of the app's month view. With JS, the balance is random per visit (500-10,000; income = balance + actual expenses) and counts up once, on first view; the static HTML numbers are only the no-JS fallback.
 - **App UI scenes**: The app's screens are rendered in HTML/CSS (not screenshots), sized in `cqw` units inside `.phone`. Swipe, add-expense and reorder scenes loop only while visible. Update them by hand when the app's design changes.
 - **Features and pricing**: Plain grouped-list rows in the app's own style (no invented icons); Free vs Pro as two pricing cards (Pro highlighted with a Recommended badge), no download buttons inside the cards. On mobile they are a switchable segmented control (`#planGrid[data-plan]`, Free/Pro, Pro default) showing one card at a time; both show side by side at >=900px. No-JS fallback shows both stacked
 - **Sticky download bar**: Fixed bottom bar on `index.html` that appears after the hero CTA scrolls away and hides over the final CTA/footer (safe-area aware)

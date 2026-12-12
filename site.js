@@ -27,10 +27,16 @@ if(planGrid&&planBtns.length){
 const bar=$('bar');
 if(bar) addEventListener('scroll',()=>bar.classList.toggle('scrolled',scrollY>8),{passive:true});
 
-/* hero: final balance is in the HTML (no-JS safe); count up once when first seen, then settle */
-const hp=$('heroPhone');
-if(hp && !reduce){
-  const hBal=$('hBal'),final=parseFloat(hBal.dataset.value||hBal.textContent)||0;
+/* hero: random balance 500-10000 per visit (income = balance + actual expenses); the static
+   HTML numbers are only the no-JS fallback. Counts up once when first seen, then settles. */
+const hp=$('heroPhone'),hBal=$('hBal'),hInc=$('hInc');
+if(hp&&hBal){
+  const ACTUAL=3016.32;
+  const final=Math.round((500+Math.random()*9500)*100)/100;
+  if(hInc) hInc.textContent='+'+fmt(final+ACTUAL);
+  hBal.dataset.value=String(final);
+  if(reduce){ hBal.textContent=fmt(final); }
+  else{
   hBal.textContent=fmt(0);
   let done=false;
   const io=new IntersectionObserver(es=>es.forEach(e=>{
@@ -41,6 +47,7 @@ if(hp && !reduce){
     }
   }),{threshold:.4});
   io.observe(hp);
+  }
 }
 
 /* scenes loop while visible (they restart themselves), pause off-screen */
